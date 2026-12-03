@@ -33,7 +33,8 @@ public class NoHotbarQuickMoveClient {
 
     private void onTick(ClientTickEvent.Post event) {
         Minecraft mc = Minecraft.getInstance();
-        if (mc.player == null || mc.getConnection() == null || !Config.SPEC.isLoaded()) {
+        var connection = mc.getConnection();
+        if (mc.player == null || connection == null || !Config.SPEC.isLoaded()) {
             return;
         }
         if (++ticks < 20) {
@@ -44,7 +45,7 @@ public class NoHotbarQuickMoveClient {
         if (current.equals(lastSent)) {
             return;
         }
-        if (!mc.getConnection().hasChannel(SettingsPayload.TYPE)) {
+        if (!connection.hasChannel(SettingsPayload.TYPE)) {
             return; // на сервере нет мода
         }
         PacketDistributor.sendToServer(new SettingsPayload(current.quickMove(), current.pickup()));
