@@ -1,0 +1,6 @@
+{
+  "nohotbarquickmove.configuration.title": "Don't Fill My Hotbar",
+  "nohotbarquickmove.configuration.quickMove": "Shift+click skips hotbar",
+  "nohotbarquickmove.configuration.pickupNoHotbar": "Do not fill the hotbar when pickup items"
+
+}

@@ -1,0 +1,26 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT"
+
+[[mods]]
+modId = "nohotbarquickmove"
+version = "${mod_version}"
+displayName = "[DFMH] Don`t Fill My Hotbar"
+description = '''Shift-click and Mouse Tweaks quick-move no longer put items from containers into the hotbar.'''
+
+[[mixins]]
+config = "nohotbarquickmove.mixins.json"
+
+[[dependencies.nohotbarquickmove]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.0,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.nohotbarquickmove]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.22)"
+ordering = "NONE"
+side = "BOTH"

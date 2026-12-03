@@ -1,0 +1,6 @@
+
+{
+  "nohotbarquickmove.configuration.title": "Don't Fill My Hotbar",
+  "nohotbarquickmove.configuration.quickMove": "Shift+клик в обход хотбара",
+  "nohotbarquickmove.configuration.pickupNoHotbar": "Не заполнять хотбар при подборе предметов"
+}
